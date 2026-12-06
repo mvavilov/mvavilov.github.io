@@ -56,7 +56,7 @@ layout: default
 <div class="areas">
 {% for area_id in site.data.research_areas_index.areas %}{% assign area = site.data.research_areas[area_id] %}{% if area %}
 <div>
-<h3>{{ area.title }}</h3>
+{% assign icon = site.static_files | where: 'path', area.icon | first %}<div class="area-head">{% if icon %}<span class="area-icon" aria-hidden="true">{% assign icon_rel = area.icon | remove_first: '/' %}{% include_relative {{ icon_rel }} %}</span>{% endif %}<h3>{{ area.title }}</h3></div>
 <ol class="cites">
 {% for paper in area.selected_papers %}<li><span class="t">{{ paper.title }}</span> <span class="a">{{ paper.authors }}.</span> <span class="v">{% if paper.url %}<a href="{{ paper.url }}">{{ paper.journal }}</a>{% else %}{{ paper.journal }}{% endif %} ({{ paper.year }})</span></li>
 {% endfor %}
@@ -72,7 +72,7 @@ layout: default
 <div>
 <h3>Collaborators</h3>
 <ul>
-<li>Vladimir E. Manucharyan (University of Maryland): fluxonium qubits</li>
+<li>Vladimir E. Manucharyan (EPFL): fluxonium qubits</li>
 <li>Chen Wang (University of Massachusetts Amherst): circuit QED</li>
 <li>Javad Shabani (New York University): hybrid superconducting devices</li>
 <li>Robert McDermott (University of Wisconsin–Madison): superconducting circuits</li>

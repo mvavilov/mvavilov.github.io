@@ -3,6 +3,18 @@ title: Josephson Junction Physics
 icon: /assets/icons/themes/josephson.svg
 
 selected_papers:
+  - title: "Anharmonicity and charge-noise sensitivity of Fraunhofer qubit"
+    authors: "Longyu Ma, Tony Liu, Javad Shabani, Kasra Sardashti, Vladimir E. Manucharyan, Maxim G. Vavilov"
+    year: "2026"
+    journal: "Phys. Rev. B 114, 264514"
+    url: "https://doi.org/10.1103/cky2-k5qs"
+    
+  - title: "Strongly anharmonic flux-tunable transmon based on InAs-Al 2D heterostructure"
+    authors: "Shukai Liu, Arunav Bordoloi, Jacob Issokson, Ido Levy, Maxim G. Vavilov, Javad Shabani, Vladimir E. Manucharyan"
+    year: "2026"
+    journal: "Nat. Commun. 17, 740"
+    url: "https://doi.org/10.1038/s41467-025-67420-1"
+    
   - title: "Quasiparticle dynamics in epitaxial Al-InAs planar Josephson junctions"
     authors: "Bassel Heiba Elfeky, William M. Strickland, Jaewoo Lee, James T. Farmer, Sadman Shanto, Azarin Zarassi, Dylan Langone, Maxim G. Vavilov, Eli M. Levenson-Falk, Javad Shabani"
     year: "2023"

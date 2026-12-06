@@ -11,16 +11,6 @@ Jiakai Wang:
     computing.
   position: PhD Student
   email: jwang2648atwisc.edu
-Longyu Ma:
-  name: Longyu Ma
-  image: Longyu Ma.jpg
-  personal_website:
-  social_media:
-    linkedin:
-    github:
-  bio: Undergraduate student in physics.
-  position: Undergraduate Student
-  email: ''
 Nick Dimitriv:
   name: Nick Dimitriv
   image: Nick Dimitriv.jpg
@@ -32,17 +22,6 @@ Nick Dimitriv:
   bio: Former Master student => Phd in EPFL
   position: ''
   email: ''
-Valeria Moreno:
-  name: Valeria Moreno
-  image: Valeria Moreno.jpg
-  personal_website: ''
-  social_media:
-    linkedin: https://linkedin.com/in/valeriadiazmoreno
-    twitter: ''
-    github: ''
-  bio: Undergraduate student in physics and data science.
-  position: Fluxonium qubits
-  email: ''
 Yinqi Chen:
   name: Yinqi Chen
   image: default.jpg
@@ -53,15 +32,4 @@ Yinqi Chen:
     github: ''
   bio: Former Phd student
   position: ''
-  email: ''
-Tony Liu:
-  name: Tony Liu
-  image: Tony Liu.png
-  personal_website: ''
-  social_media:
-    linkedin: ''
-    twitter: ''
-    github: ''
-  bio: Postdoc working on theoretical condensed matter physics.
-  position: Postdoc
   email: ''

@@ -3,11 +3,11 @@ title: Circuit QED & Quantum Circuits
 icon: /assets/icons/themes/circuit_qed.svg
 
 selected_papers:
-  - title: "Voltage Activated Parametric Entangling Gates on Gatemons"
+  - title: "Voltage-activated parametric entangling gates based on gatemon qubits"
     authors: "Yinqi Chen, Konstantin N. Nesterov, Hugh Churchill, Javad Shabani, Vladimir E. Manucharyan, Maxim G. Vavilov"
     year: "2023"
-    journal: "arXiv:2304.08469"
-    url: "https://arxiv.org/abs/2304.08469"
+    journal: "Phys. Rev. Applied 20, 044012"
+    url: "https://doi.org/10.1103/PhysRevApplied.20.044012"
     
   - title: "Excitation dynamics in inductively coupled fluxonium circuits"
     authors: "A. Barış Özgüler, Vladimir E. Manucharyan, Maxim G. Vavilov"

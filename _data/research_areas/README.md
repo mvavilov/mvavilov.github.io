@@ -10,7 +10,7 @@ Create or edit `_data/research_areas/<id>.yml`:
 ```yaml
 id: my_area
 title: My Research Area
-icon: /assets/icons/themes/my_icon.svg   # kept for reference; not displayed
+icon: /assets/icons/themes/my_icon.svg   # drawn next to the title; leave out for no icon
 
 selected_papers:
   - title: "Paper Title"
@@ -27,6 +27,9 @@ areas:
   - fluxonium
   - my_area
 ```
+
+Icons are small line drawings (48×48 SVG, `stroke="currentColor"`) in `assets/icons/themes/`, inserted into the
+page so they follow the text colour. An `icon` path that doesn't exist is skipped.
 
 Remove an id from that list (or comment it out with `#`) to hide the area without deleting its file.
 `decoherence.yml` and `hybrid_systems.yml` are kept but hidden.

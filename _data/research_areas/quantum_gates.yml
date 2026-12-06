@@ -3,6 +3,24 @@ title: Quantum Gate Operations
 icon: /assets/icons/themes/quantum_gates.svg
 
 selected_papers:
+  - title: "Reduced leakage in single-qubit transmon gates driven by single flux quantum pulses"
+    authors: "Lucas A. Rogers, Oleg Mukhanov, Maxim G. Vavilov"
+    year: "2026"
+    journal: "arXiv:2611.41325"
+    url: "https://arxiv.org/abs/2611.41325"
+    
+  - title: "Cross-resonant gates in hybrid fluxonium-transmon systems"
+    authors: "Nikola D. Dimitrov, Chen Wang, Vladimir E. Manucharyan, Maxim G. Vavilov"
+    year: "2026"
+    journal: "Phys. Rev. Applied 26, 014004"
+    url: "https://doi.org/10.1103/2j47-b79k"
+    
+  - title: "CNOT gates in inductively coupled multi-fluxonium systems"
+    authors: "Valeria Díaz Moreno, Nikola D. Dimitrov, Vladimir E. Manucharyan, Maxim G. Vavilov"
+    year: "2025"
+    journal: "arXiv:2512.11756"
+    url: "https://arxiv.org/abs/2512.11756"
+    
   - title: "Fast Flux Entangling Gate for Fluxonium Circuits"
     authors: "Yinqi Chen, Konstantin N. Nesterov, Vladimir E. Manucharyan, Maxim G. Vavilov"
     year: "2022"
@@ -15,9 +33,9 @@ selected_papers:
     journal: "Phys. Rev. Applied 18, 034063"
     url: "https://doi.org/10.1103/PhysRevApplied.18.034063"
     
-  - title: "Demonstration of the Two-Fluxonium Cross-Resonance Gate"
+  - title: "Two-Fluxonium Cross-Resonance Gate"
     authors: "Ebru Dogan, Dario Rosenstock, Loïck Le Guevel, Haonan Xiong, Raymond A. Mencia, Aaron Somoroff, Konstantin N. Nesterov, Maxim G. Vavilov, Vladimir E. Manucharyan, Chen Wang"
-    year: "2022"
-    journal: "arXiv:2204.11829"
-    url: "https://arxiv.org/abs/2204.11829"
+    year: "2023"
+    journal: "Phys. Rev. Applied 20, 024011"
+    url: "https://doi.org/10.1103/PhysRevApplied.20.024011"
 
