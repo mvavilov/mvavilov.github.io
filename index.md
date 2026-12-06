@@ -80,7 +80,7 @@ layout: default
 </div>
 <div>
 <h3>Industry advisory</h3>
-<p>Advisory Board Member at <a href="https://seeqc.com/">SEEQC</a>, a quantum computing company developing scalable digital quantum management systems and system-on-chip solutions for practical quantum computing.</p>
+<p>Scientific Advisor at <a href="https://seeqc.com/">SEEQC</a>, a quantum computing company developing scalable digital quantum management systems and system-on-chip solutions for practical quantum computing.</p>
 </div>
 </div>
 </section>
