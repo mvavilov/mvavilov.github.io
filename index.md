@@ -75,7 +75,15 @@ layout: default
 <li>Vladimir E. Manucharyan (EPFL): fluxonium qubits</li>
 <li>Chen Wang (University of Massachusetts Amherst): circuit QED</li>
 <li>Javad Shabani (New York University): hybrid superconducting devices</li>
-<li>Robert McDermott (University of Wisconsin–Madison): superconducting circuits</li>
+</ul>
+</div>
+<div>
+<h3>At UW–Madison</h3>
+<ul>
+<li>Robert McDermott: superconducting circuits</li>
+<li>Alex Levchenko: superconductivity and Josephson junctions</li>
+<li>Robert Joynt: noise and decoherence in qubits</li>
+<li>Ilya Esterlis: electromagnetic noise from superconductors</li>
 </ul>
 </div>
 <div>
