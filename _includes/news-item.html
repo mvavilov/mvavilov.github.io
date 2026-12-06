@@ -1,0 +1,1 @@
+{% assign it = include.item %}{% assign link = it.link | strip %}<li><time datetime="{{ it.date }}">{{ it.date | date: "%b %-d, %Y" }}</time><div><span class="title">{% if link != '' and link != '#' %}<a href="{{ link }}">{{ it.title }}</a>{% else %}{{ it.title }}{% endif %}</span>{% if it.summary %}<span class="summary">{{ it.summary }}</span>{% endif %}</div></li>

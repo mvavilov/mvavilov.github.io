@@ -4,16 +4,10 @@
     {% include head.html %}
 </head>
 <body>
-    <header>
-        {% include navigation.html %}
-    </header>
-
-    <main>
+    {% include navigation.html %}
+    <main class="wrap">
         {{ content }}
     </main>
-
     {% include footer.html %}
-    
-    <script src="{{ site.baseurl }}/js/main.js"></script>
 </body>
 </html>

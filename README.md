@@ -1,170 +1,31 @@
-# Prof. Maxim Vavilov - Research Website
+# mvavilov.github.io
 
-A sophisticated academic website for Prof. Maxim Vavilov's condensed matter theory and quantum computing research group at the University of Wisconsin-Madison.
+Website of Maxim G. Vavilov's group, Department of Physics, University of Wisconsin–Madison.
+Live at <https://mvavilov.github.io>. GitHub Pages rebuilds the site a minute or two after every commit to `main`.
 
-## Features
+## Editing content
 
-- 🎓 **Academic Design**: Elegant typography with serif headings, muted color palette
-- 📚 **Automatic Publications**: Real-time arXiv integration - publications auto-fetch on page load
-- 🔬 **Physics-Focused**: Content emphasizes deep physics research (fluxonium qubits, Josephson junctions, circuit QED)
-- 📱 **Responsive**: Works perfectly on all devices
-- ⚡ **Fast**: Optimized CSS and efficient JavaScript
+All content lives in plain-text data files in `_data/`. Edit them on github.com: open the file, click the pencil
+icon, change it, and "Commit changes". Keep the indentation (two spaces) and the quotes as they are.
 
-## Design Philosophy
+| What | File | How |
+|---|---|---|
+| News | `_data/news.yml` | Add an item at the top: `title`, `date` (YYYY-MM-DD), `summary`, `link` (or `""`), `category`. The home page shows the five newest; older ones fold under "Earlier news". |
+| Publications page | `_data/publications.yml` | Add an entry at the top (newest first): `title`, `authors`, `journal` (e.g. `"Phys. Rev. B 101, 125414"`, or `""` for a preprint), `year`, `doi`, `arxiv`. |
+| Research areas and their selected papers | `_data/research_areas/*.yml` and `_data/research_areas_index.yml` | See `_data/research_areas/README.md`. |
+| Group members | `_data/members.yml`, photos in `members/` | See `members/README.md`. |
+| Alumni | `_data/alumni.yml` | Three lists: `phd_alumni`, `postdoc_alumni`, `masters_undergrad_alumni` (the last also has `type`). |
 
-**Sophisticated Academic Aesthetic** - not trendy, not startup-like
-- Muted navy blues and charcoal backgrounds (no bright colors)
-- Georgia serif for headings (elegant, academic)
-- Clean, professional layout
-- Minimal effects, maximum readability
+Text on the home page itself (intro paragraph, research overview, collaborations, "Join the group") is in `index.md`.
 
-## Key Pages
+## Files
 
-### Homepage (`index.md`)
-- Professional hero section
-- 6 research areas based on actual publications
-- Recent publications highlight
-- Collaborations & advisory board roles
-- Contact call-to-action
+- `index.md`: home page (intro, news, research, collaborations, group, join).
+- `publications.md`: publications page, built from `_data/publications.yml`.
+- `_layouts/default.html`, `_includes/`: page frame (header, footer) and the news line template.
+- `css/site.css`: the only stylesheet. The site uses no JavaScript.
+- `images/`, `members/`, `assets/`: photos, logos, favicon.
 
-### Publications (`publications.md`)
-- **Automatically fetches from arXiv API**
-- Organized by year
-- Highlights Prof. Vavilov's name
-- Links to arXiv, PDF, DOI
-- No manual updates needed!
+## Building locally (optional)
 
-### Contact (`contact.md`)
-- Contact information
-- Prospective student information
-- Collaboration opportunities
-
-## Automatic arXiv Integration
-
-Publications are fetched automatically from arXiv when the publications page loads:
-
-```javascript
-// Fetches from: https://export.arxiv.org/api/query
-// Query: au:Maxim+G+Vavilov
-// Displays: Latest 50 papers, sorted by date, grouped by year
-```
-
-**No manual updates required** - always current!
-
-## Color Palette
-
-```css
---color-primary: #2c4a6b;        /* Deep navy blue */
---color-secondary: #4a6b8a;      /* Muted steel blue */
---color-accent: #6b5b4a;         /* Warm bronze */
---color-bg-dark: #0d1117;        /* Deep charcoal */
---color-text: #e6edf3;           /* Soft white */
-```
-
-## Structure
-
-```
-├── _includes/              # Reusable components
-│   ├── head.html          # HTML head
-│   ├── navigation.html    # Navigation bar
-│   └── footer.html        # Footer
-├── _layouts/
-│   └── default.html       # Default layout
-├── css/
-│   └── styles.css         # Main stylesheet (~650 lines)
-├── js/
-│   └── main.js            # JavaScript + arXiv fetching
-├── index.md               # Homepage
-├── publications.md        # Publications (auto-loading)
-├── contact.md             # Contact page
-└── _config.yml            # Jekyll configuration
-```
-
-## Local Development
-
-```bash
-bundle install
-bundle exec jekyll serve
-```
-
-Visit `http://localhost:4000`
-
-## Deployment
-
-Push to GitHub - automatically deploys via GitHub Pages.
-
-## Customization
-
-### Change Colors
-
-Edit `css/styles.css`:
-
-```css
-:root {
-    --color-primary: #2c4a6b;      /* Your color here */
-    --color-secondary: #4a6b8a;
-    --color-accent: #6b5b4a;
-}
-```
-
-### Update Research Areas
-
-Edit `index.md` - research areas based on Prof. Vavilov's actual publications
-
-### Add Pages
-
-Create `yourpage.md` with front matter:
-
-```yaml
----
-layout: default
-title: "Your Title"
----
-
-Your content here...
-```
-
-Update navigation in `_includes/navigation.html`
-
-## Research Focus
-
-Based on Prof. Vavilov's actual research:
-- Fluxonium qubits (99.9%+ fidelity gates)
-- Josephson junction physics
-- Circuit QED theory
-- Mesoscale & nanoscale physics
-- Quantum many-body systems
-- Quantum gate operations
-
-## External Links
-
-- arXiv: https://arxiv.org/search/?query=Maxim+G+Vavilov&searchtype=author
-- ORCID: https://orcid.org/0000-0002-4953-8069
-- Department: https://physics.wisc.edu/
-
-## Technical Notes
-
-- **Jekyll**: Static site generator
-- **No database**: Publications fetched client-side from arXiv API
-- **SEO optimized**: Proper meta tags and semantic HTML
-- **Performance**: Single CSS file, minimal JavaScript
-- **Accessibility**: WCAG compliant
-
-## Browser Support
-
-- Chrome/Edge (latest)
-- Firefox (latest)
-- Safari (latest)
-- Mobile browsers
-
-## License
-
-© 2025 Prof. Maxim Vavilov. All rights reserved.
-
-## Contact
-
-Website issues: vavilov@wisc.edu
-
----
-
-**Academic. Elegant. Automatic.**
+`bundle install && bundle exec jekyll serve`, then open <http://localhost:4000>.

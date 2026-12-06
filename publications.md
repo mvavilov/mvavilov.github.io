@@ -1,25 +1,18 @@
 ---
 layout: default
-title: "Publications - Prof. Maxim Vavilov"
+title: Publications
+permalink: /publications/
 ---
-
-<section class="section-card">
-    <h1 class="section-title">Publications & Preprints</h1>
-    
-    <div class="text-center mb-3">
-        <p style="font-size: 1rem; color: var(--color-text-medium); max-width: 800px; margin: 0 auto 2.5rem; line-height: 1.7;">
-            Publications are automatically loaded from the arXiv database. For additional information, 
-            visit the <a href="https://arxiv.org/search/?query=Maxim+G+Vavilov&searchtype=author" 
-            target="_blank" style="color: var(--color-uw-red); border-bottom: 1px solid var(--color-uw-red);">arXiv profile</a>
-            or <a href="https://orcid.org/0000-0002-4953-8069" target="_blank" 
-            style="color: var(--color-uw-red); border-bottom: 1px solid var(--color-uw-red);">ORCID</a>.
-        </p>
-    </div>
-
-    <div id="publications-list" class="publications-list">
-        <div style="text-align: center; padding: 3rem; color: var(--color-text-muted);">
-            <div class="loading" style="margin: 0 auto 1rem;"></div>
-            <p>Loading publications from arXiv...</p>
-        </div>
-    </div>
+{% assign years = site.data.publications | group_by: 'year' %}
+<section class="section pubs-page">
+<h1>Publications</h1>
+<p class="muted">Also on <a href="https://arxiv.org/a/vavilov_m_1">arXiv</a> and <a href="https://orcid.org/0000-0002-4953-8069">ORCID</a>.</p>
+{% for y in years %}
+<div class="year">
+<h2 id="y{{ y.name }}">{{ y.name }}</h2>
+<ol class="cites">
+{% for p in y.items %}<li><span class="t">{{ p.title }}</span> <span class="a">{{ p.authors }}.</span> <span class="v">{% if p.journal and p.journal != '' %}{% if p.doi and p.doi != '' %}<a href="https://doi.org/{{ p.doi }}">{{ p.journal }}</a>{% else %}{{ p.journal }}{% endif %}{% else %}Preprint{% endif %}{% if p.arxiv and p.arxiv != '' %} · <a href="https://arxiv.org/abs/{{ p.arxiv }}">arXiv:{{ p.arxiv }}</a>{% endif %}</span></li>
+{% endfor %}</ol>
+</div>
+{% endfor %}
 </section>

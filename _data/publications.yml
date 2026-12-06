@@ -1,0 +1,782 @@
+# Publications, newest first. Rendered on /publications grouped by year.
+# To add a paper, copy an entry and edit it. Fields:
+#   title, authors (as printed), journal ("Phys. Rev. B 101, 125414"; leave "" for a preprint),
+#   year, doi (without https://doi.org/), arxiv (e.g. 2603.21003). Leave a field "" if unknown.
+# Built 2026-12-05 from ORCID 0000-0002-4953-8069, arXiv (arxiv.org/a/vavilov_m_1), OpenAlex and Crossref.
+
+- title: "Anharmonicity and charge-noise sensitivity of Fraunhofer qubit"
+  authors: "Longyu Ma, Tony Liu, Javad Shabani, Kasra Sardashti, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 114, 264514"
+  year: 2026
+  doi: "10.1103/cky2-k5qs"
+  arxiv: "2603.06830"
+
+- title: "Reduced leakage in single-qubit transmon gates driven by single flux quantum pulses"
+  authors: "Lucas A. Rogers, Oleg Mukhanov, Maxim G. Vavilov"
+  journal: ""
+  year: 2026
+  doi: ""
+  arxiv: "2611.41325"
+
+- title: "Evanescent-wave Johnson Noise from Superconductors"
+  authors: "Hruday Mallubhotla, Gustav Romare, Ilya Esterlis, Maxim Vavilov, Robert Joynt, Alex Levchenko"
+  journal: ""
+  year: 2026
+  doi: ""
+  arxiv: "2609.36497"
+
+- title: "Cross-resonant gates in hybrid fluxonium-transmon systems"
+  authors: "Nikola D. Dimitrov, Chen Wang, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "Phys. Rev. Applied 26, 014004"
+  year: 2026
+  doi: "10.1103/2j47-b79k"
+  arxiv: "2509.07935"
+
+- title: "Erasure Conversion in Integer Fluxonium Qubits"
+  authors: "Jiakai Wang, Raymond A. Mencia, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "PRX Quantum 7, 020339"
+  year: 2026
+  doi: "10.1103/jszm-48h7"
+  arxiv: "2603.21003"
+
+- title: "Strongly anharmonic flux-tunable transmon based on InAs-Al 2D heterostructure"
+  authors: "Shukai Liu, Arunav Bordoloi, Jacob Issokson, Ido Levy, Maxim G. Vavilov, Javad Shabani, Vladimir E. Manucharyan"
+  journal: "Nat. Commun. 17, 740"
+  year: 2026
+  doi: "10.1038/s41467-025-67420-1"
+  arxiv: "2503.12288"
+
+- title: "CNOT gates in inductively coupled multi-fluxonium systems"
+  authors: "Valeria Díaz Moreno, Nikola D. Dimitrov, Vladimir Manucharyan, Maxim Vavilov"
+  journal: ""
+  year: 2025
+  doi: ""
+  arxiv: "2512.11756"
+
+- title: "24 Days-Stable CNOT Gate on Fluxonium Qubits with Over 99.9% Fidelity"
+  authors: "Wei-Ju Lin, Hyunheung Cho, Yinqi Chen, Maxim G. Vavilov, Chen Wang, Vladimir E. Manucharyan"
+  journal: "PRX Quantum 6, 010349"
+  year: 2025
+  doi: "10.1103/prxquantum.6.010349"
+  arxiv: "2407.15783"
+
+- title: "Verifying the analogy between transversely coupled spin-1/2 systems and inductively-coupled fluxoniums"
+  authors: "Wei-Ju Lin, Hyunheung Cho, Yinqi Chen, Maxim G Vavilov, Chen Wang, Vladimir E Manucharyan"
+  journal: "New J. Phys. 27, 033012"
+  year: 2025
+  doi: "10.1088/1367-2630/adb77b"
+  arxiv: "2407.15450"
+
+- title: "Integer Fluxonium Qubit"
+  authors: "Raymond A. Mencia, Wei-Ju Lin, Hyunheung Cho, Maxim G. Vavilov, Vladimir E. Manucharyan"
+  journal: "PRX Quantum 5, 040318"
+  year: 2024
+  doi: "10.1103/prxquantum.5.040318"
+  arxiv: "2403.16780"
+
+- title: "Fluxonium qubits in a flip-chip package"
+  authors: "Aaron Somoroff, Patrick Truitt, Adam Weis, Jacob Bernhardt, Daniel Yohannes, Jason Walter, Konstantin Kalashnikov, Mario Renzullo, Raymond A. Mencia, Maxim G. Vavilov, Vladimir E. Manucharyan, Igor V. Vernik, Oleg A. Mukhanov"
+  journal: "Phys. Rev. Applied 21, 024015"
+  year: 2024
+  doi: "10.1103/physrevapplied.21.024015"
+  arxiv: "2303.01481"
+
+- title: "Voltage-activated parametric entangling gates based on gatemon qubits"
+  authors: "Yinqi Chen, Konstantin N. Nesterov, Hugh Churchill, Javad Shabani, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "Phys. Rev. Applied 20, 044012"
+  year: 2023
+  doi: "10.1103/physrevapplied.20.044012"
+  arxiv: "2304.08469"
+
+- title: "Quasiparticle Dynamics in Epitaxial Al-InAs Planar Josephson Junctions"
+  authors: "Bassel Heiba Elfeky, William M. Strickland, Jaewoo Lee, James T. Farmer, Sadman Shanto, Azarin Zarassi, Dylan Langone, Maxim G. Vavilov, Eli M. Levenson-Falk, Javad Shabani"
+  journal: "PRX Quantum 4, 030339"
+  year: 2023
+  doi: "10.1103/prxquantum.4.030339"
+  arxiv: "2303.04784"
+
+- title: "Two-Fluxonium Cross-Resonance Gate"
+  authors: "Ebru Dogan, Dario Rosenstock, Loïck Le Guevel, Haonan Xiong, Raymond A. Mencia, Aaron Somoroff, Konstantin N. Nesterov, Maxim G. Vavilov, Vladimir E. Manucharyan, Chen Wang"
+  journal: "Phys. Rev. Applied 20, 024011"
+  year: 2023
+  doi: "10.1103/physrevapplied.20.024011"
+  arxiv: "2204.11829"
+
+- title: "Superconducting Resonators with Voltage-Controlled Frequency and Nonlinearity"
+  authors: "William M. Strickland, Bassel Heiba Elfeky, Joseph O’Connell Yuan, William F. Schiela, Peng Yu, Dylan Langone, Maxim G. Vavilov, Vladimir E. Manucharyan, Javad Shabani"
+  journal: "Phys. Rev. Applied 19, 034021"
+  year: 2023
+  doi: "10.1103/physrevapplied.19.034021"
+  arxiv: "2210.02491"
+
+- title: "CNOT Gates for Fluxonium Qubits via Selective Darkening of Transitions"
+  authors: "Konstantin N. Nesterov, Chen Wang, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "Phys. Rev. Applied 18, 034063"
+  year: 2022
+  doi: "10.1103/physrevapplied.18.034063"
+  arxiv: "2202.04583"
+
+- title: "Fast Flux Entangling Gate for Fluxonium Circuits"
+  authors: "Yinqi Chen, Konstantin N. Nesterov, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "Phys. Rev. Applied 18, 034027"
+  year: 2022
+  doi: "10.1103/physrevapplied.18.034027"
+  arxiv: "2110.00632"
+
+- title: "Arbitrary controlled-phase gate on fluxonium qubits using differential ac Stark shifts"
+  authors: "Haonan Xiong, Quentin Ficheux, Aaron Somoroff, Long B. Nguyen, Ebru Dogan, Dario Rosenstock, Chen Wang, Konstantin N. Nesterov, Maxim G. Vavilov, Vladimir E. Manucharyan"
+  journal: "Phys. Rev. Research 4, 023040"
+  year: 2022
+  doi: "10.1103/physrevresearch.4.023040"
+  arxiv: "2103.04491"
+
+- title: "Fate of Quantum Many-Body Scars in the Presence of Disorder"
+  authors: "Ian Mondragon-Shem, Maxim G. Vavilov, Ivar Martin"
+  journal: "PRX Quantum 2, 030349"
+  year: 2021
+  doi: "10.1103/prxquantum.2.030349"
+  arxiv: "2010.10535"
+
+- title: "Proposal for Entangling Gates on Fluxonium Qubits via a Two-Photon Transition"
+  authors: "Konstantin N. Nesterov, Quentin Ficheux, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "PRX Quantum 2, 020345"
+  year: 2021
+  doi: "10.1103/prxquantum.2.020345"
+  arxiv: "2011.10011"
+
+- title: "Fast Logic with Slow Qubits: Microwave-Activated Controlled-Z Gate on Low-Frequency Fluxoniums"
+  authors: "Quentin Ficheux, Long B. Nguyen, Aaron Somoroff, Haonan Xiong, Konstantin N. Nesterov, Maxim G. Vavilov, Vladimir E. Manucharyan"
+  journal: "Phys. Rev. X 11, 021026"
+  year: 2021
+  doi: "10.1103/physrevx.11.021026"
+  arxiv: "2011.02634"
+
+- title: "Excitation dynamics in inductively coupled fluxonium circuits"
+  authors: "A. Barış Özgüler, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: ""
+  year: 2021
+  doi: ""
+  arxiv: "2104.03300"
+
+- title: "Impacts of random filling on spin squeezing via Rydberg dressing in optical clocks"
+  authors: "Jacques Van Damme, Xin Zheng, Mark Saffman, Maxim G. Vavilov, Shimon Kolkowitz"
+  journal: "Phys. Rev. A 103, 023106"
+  year: 2021
+  doi: "10.1103/physreva.103.023106"
+  arxiv: "2010.04776"
+
+- title: "Multiterminal Josephson Effect"
+  authors: "Natalia Pankratova, Hanho Lee, Roman Kuzmin, Kaushini Wickramasinghe, William Mayer, Joseph Yuan, Maxim G. Vavilov, Javad Shabani, Vladimir E. Manucharyan"
+  journal: "Phys. Rev. X 10, 031051"
+  year: 2020
+  doi: "10.1103/physrevx.10.031051"
+  arxiv: "1812.06017"
+
+- title: "Counting statistics of microwave photons in circuit QED"
+  authors: "Konstantin N. Nesterov, Ivan V. Pechenezhskiy, Maxim G. Vavilov"
+  journal: "Phys. Rev. A 101, 052321"
+  year: 2020
+  doi: "10.1103/physreva.101.052321"
+  arxiv: "1911.05933"
+
+- title: "Majorana bound states in nanowire-superconductor hybrid systems in periodic magnetic fields"
+  authors: "Viktoriia Kornich, Maxim G. Vavilov, Mark Friesen, M. A. Eriksson, S. N. Coppersmith"
+  journal: "Phys. Rev. B 101, 125414"
+  year: 2020
+  doi: "10.1103/physrevb.101.125414"
+  arxiv: "1911.06794"
+
+- title: "Response of a quantum disordered spin system to a local periodic drive"
+  authors: "A. Barış Özgüler, Canran Xu, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 101, 024204"
+  year: 2020
+  doi: "10.1103/physrevb.101.024204"
+  arxiv: "1910.01628"
+
+- title: "Hardware-Efficient Qubit Control with Single-Flux-Quantum Pulse Sequences"
+  authors: "Kangbo Li, R. McDermott, Maxim G. Vavilov"
+  journal: "Phys. Rev. Applied 12, 014044"
+  year: 2019
+  doi: "10.1103/physrevapplied.12.014044"
+  arxiv: "1902.02911"
+
+- title: "A tunable quantum dissipator for active resonator reset in circuit QED"
+  authors: "Clement H Wong, Chris Wilen, Robert McDermott, Maxim G Vavilov"
+  journal: "Quantum Sci. Technol. 4, 025001"
+  year: 2019
+  doi: "10.1088/2058-9565/aaf6d3"
+  arxiv: "1806.01880"
+
+- title: "Digital Coherent Control of a Superconducting Qubit"
+  authors: "E. Leonard, M. A. Beck, J. Nelson, B.G. Christensen, T. Thorbeck, C. Howington, A. Opremcak, I.V. Pechenezhskiy, K. Dodge, N.P. Dupuis, M.D. Hutchings, J. Ku, F. Schlenker, J. Suttle, C. Wilen, S. Zhu, M.G. Vavilov, B.L.T. Plourde, R. McDermott"
+  journal: "Phys. Rev. Applied 11, 014009"
+  year: 2019
+  doi: "10.1103/physrevapplied.11.014009"
+  arxiv: "1806.07930"
+
+- title: "Steering random spin systems to speed up the quantum adiabatic algorithm"
+  authors: "A. Barış Özgüler, Robert Joynt, Maxim G. Vavilov"
+  journal: "Phys. Rev. A 98, 062311"
+  year: 2018
+  doi: "10.1103/physreva.98.062311"
+  arxiv: "1804.01180"
+
+- title: "Phonon-induced decoherence of a charge quadrupole qubit"
+  authors: "Viktoriia Kornich, Maxim G Vavilov, Mark Friesen, S N Coppersmith"
+  journal: "New J. Phys. 20, 103048"
+  year: 2018
+  doi: "10.1088/1367-2630/aae61f"
+  arxiv: "1802.05849"
+
+- title: "Microwave-activated controlled-<i>Z</i> gate for fixed-frequency fluxonium qubits"
+  authors: "Konstantin N. Nesterov, Ivan V. Pechenezhskiy, Chen Wang, Vladimir E. Manucharyan, Maxim G. Vavilov"
+  journal: "Phys. Rev. A 98, 030301"
+  year: 2018
+  doi: "10.1103/physreva.98.030301"
+  arxiv: "1802.03095"
+
+- title: "Measurement of a superconducting qubit with a microwave photon counter"
+  authors: "A. Opremcak, I. V. Pechenezhskiy, C. Howington, B. G. Christensen, M. A. Beck, E. Leonard, J. Suttle, C. Wilen, K. N. Nesterov, G. J. Ribeill, T. Thorbeck, F. Schlenker, M. G. Vavilov, B. L. T. Plourde, R. McDermott"
+  journal: "Science 361, 1239"
+  year: 2018
+  doi: "10.1126/science.aat4625"
+  arxiv: "1803.01014"
+
+- title: "Josephson currents in chaotic quantum dots"
+  authors: "Colin M. Whisler, Maxim G. Vavilov, Alex Levchenko"
+  journal: "Phys. Rev. B 97, 224515"
+  year: 2018
+  doi: "10.1103/physrevb.97.224515"
+  arxiv: "1804.02782"
+
+- title: "Controlled-Z gate for transmon qubits coupled by semiconductor junctions"
+  authors: "Zhenyi Qi, Hong-Yi Xie, Javad Shabani, Vladimir E. Manucharyan, Alex Levchenko, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 97, 134518"
+  year: 2018
+  doi: "10.1103/physrevb.97.134518"
+  arxiv: "1801.04291"
+
+- title: "Optimizing microwave photodetection: input–output theory"
+  authors: "M Schöndorf, L C G Govia, M G Vavilov, R McDermott, F K Wilhelm"
+  journal: "Quantum Sci. Technol. 3, 024009"
+  year: 2018
+  doi: "10.1088/2058-9565/aaa7f7"
+  arxiv: "1609.08887"
+
+- title: "Weyl nodes in Andreev spectra of multiterminal Josephson junctions: Chern numbers, conductances, and supercurrents"
+  authors: "Hong-Yi Xie, Maxim G. Vavilov, Alex Levchenko"
+  journal: "Phys. Rev. B 97, 035443"
+  year: 2018
+  doi: "10.1103/physrevb.97.035443"
+  arxiv: "1707.07712"
+
+- title: "Quantum–classical interface based on single flux quantum digital logic"
+  authors: "R McDermott, M G Vavilov, B L T Plourde, F K Wilhelm, P J Liebermann, O A Mukhanov, T A Ohki"
+  journal: "Quantum Sci. Technol. 3, 024004"
+  year: 2018
+  doi: "10.1088/2058-9565/aaa3a0"
+  arxiv: "1710.04645"
+
+- title: "Evanescent-wave Johnson noise in small devices"
+  authors: "Vickram N Premakumar, Maxim G Vavilov, Robert Joynt"
+  journal: "Quantum Sci. Technol. 3, 015001"
+  year: 2018
+  doi: "10.1088/2058-9565/aa8e15"
+  arxiv: "1705.01165"
+
+- title: "Phonon-mediated quasiparticle poisoning of superconducting microwave resonators"
+  authors: "U. Patel, Ivan V. Pechenezhskiy, B. L. T. Plourde, M. G. Vavilov, R. McDermott"
+  journal: "Phys. Rev. B 96, 220501"
+  year: 2017
+  doi: "10.1103/physrevb.96.220501"
+  arxiv: "1610.09351"
+
+- title: "Topological Andreev bands in three-terminal Josephson junctions"
+  authors: "Hong-Yi Xie, Maxim G. Vavilov, Alex Levchenko"
+  journal: "Phys. Rev. B 96, 161406"
+  year: 2017
+  doi: "10.1103/physrevb.96.161406"
+  arxiv: "1706.07804"
+
+- title: "Effects of charge noise on a pulse-gated singlet-triplet <i>S</i>–<i>T</i><sub>−</sub> qubit"
+  authors: "Zhenyi Qi, X. Wu, D. R. Ward, J. R. Prance, Dohun Kim, John King Gamble, R. T. Mohr, Zhan Shi, D. E. Savage, M. G. Lagally, M. A. Eriksson, Mark Friesen, S. N. Coppersmith, M. G. Vavilov"
+  journal: "Phys. Rev. B 96, 115305"
+  year: 2017
+  doi: "10.1103/physrevb.96.115305"
+  arxiv: "1701.06971"
+
+- title: "Response to a local quench of a system near the many-body localization transition"
+  authors: "Canran Xu, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 95, 085139"
+  year: 2017
+  doi: "10.1103/physrevb.95.085139"
+  arxiv: "1509.05158"
+
+- title: "Quantum efficiency of a single microwave photon detector based on a semiconductor double quantum dot"
+  authors: "Clement H. Wong, Maxim G. Vavilov"
+  journal: "Phys. Rev. A 95, 012325"
+  year: 2017
+  doi: "10.1103/physreva.95.012325"
+  arxiv: "1512.06939"
+
+- title: "Nonuniversal weak antilocalization effect in cubic topological Kondo insulators"
+  authors: "Maxim Dzero, Maxim G. Vavilov, Kostyantyn Kechedzhi, Victor M. Galitski"
+  journal: "Phys. Rev. B 92, 165415"
+  year: 2015
+  doi: "10.1103/physrevb.92.165415"
+  arxiv: "1507.01878"
+
+- title: "Magnetic penetration depth in disordered iron-based superconductors"
+  authors: "M. Dzero, M. Khodas, A. D. Klironomos, M. G. Vavilov, A. Levchenko"
+  journal: "Phys. Rev. B 92, 144501"
+  year: 2015
+  doi: "10.1103/physrevb.92.144501"
+  arxiv: "1507.04762"
+
+- title: "Scalable two- and four-qubit parity measurement with a threshold photon counter"
+  authors: "Luke C. G. Govia, Emily J. Pritchett, B. L. T. Plourde, Maxim G. Vavilov, R. McDermott, Frank K. Wilhelm"
+  journal: "Phys. Rev. A 92, 022335"
+  year: 2015
+  doi: "10.1103/physreva.92.022335"
+  arxiv: "1502.03340"
+
+- title: "High-fidelity qubit measurement with a microwave-photon counter"
+  authors: "Luke C. G. Govia, Emily J. Pritchett, Canran Xu, B. L. T. Plourde, Maxim G. Vavilov, Frank K. Wilhelm, R. McDermott"
+  journal: "Phys. Rev. A 90, 062307"
+  year: 2014
+  doi: "10.1103/physreva.90.062307"
+  arxiv: "1502.01564"
+
+- title: "Accurate Qubit Control with Single Flux Quantum Pulses"
+  authors: "R. McDermott, M. G. Vavilov"
+  journal: "Phys. Rev. Applied 2, 014007"
+  year: 2014
+  doi: "10.1103/physrevapplied.2.014007"
+  arxiv: "1408.0390"
+
+- title: "Nonadiabatic dynamics of a slowly driven dissipative two-level system"
+  authors: "Canran Xu, Amrit Poudel, Maxim G. Vavilov"
+  journal: "Phys. Rev. A 89, 052102"
+  year: 2014
+  doi: "10.1103/physreva.89.052102"
+  arxiv: "1402.4210"
+
+- title: "Effect of spin-density wave fluctuations on the specific heat jump in iron pnictides at the superconducting transition"
+  authors: "D. Kuzmanovski, A. Levchenko, M. Khodas, M. G. Vavilov"
+  journal: "Phys. Rev. B 89, 144503"
+  year: 2014
+  doi: "10.1103/physrevb.89.144503"
+  arxiv: "1401.1118"
+
+- title: "Electromagnetic fluctuations near thin metallic films"
+  authors: "Luke S. Langsjoen, Amrit Poudel, Maxim G. Vavilov, Robert Joynt"
+  journal: "Phys. Rev. B 89, 115401"
+  year: 2014
+  doi: "10.1103/physrevb.89.115401"
+  arxiv: "1310.2224"
+
+- title: "Full counting statistics of photons emitted by a double quantum dot"
+  authors: "Canran Xu, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 88, 195307"
+  year: 2013
+  doi: "10.1103/physrevb.88.195307"
+  arxiv: "1303.6965"
+
+- title: "Enhancement of the London Penetration Depth in Pnictides at the Onset of Spin-Density-Wave Order under Superconducting Dome"
+  authors: "A. Levchenko, M. G. Vavilov, M. Khodas, A. V. Chubukov"
+  journal: "Phys. Rev. Lett. 110, 177003"
+  year: 2013
+  doi: "10.1103/physrevlett.110.177003"
+  arxiv: "1212.5719"
+
+- title: "Quantum photovoltaic effect in double quantum dots"
+  authors: "Canran Xu, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 87, 035429"
+  year: 2013
+  doi: "10.1103/physrevb.87.035429"
+  arxiv: "1301.3788"
+
+- title: "Relaxation in quantum dots due to evanescent-wave Johnson noise"
+  authors: "Amrit Poudel, Luke S. Langsjoen, Maxim G. Vavilov, Robert Joynt"
+  journal: "Phys. Rev. B 87, 045301"
+  year: 2013
+  doi: "10.1103/physrevb.87.045301"
+  arxiv: "1211.3983"
+
+- title: "Quantum efficiency of a microwave photon detector based on a current-biased Josephson junction"
+  authors: "A. Poudel, R. McDermott, M. G. Vavilov"
+  journal: "Phys. Rev. B 86, 174506"
+  year: 2012
+  doi: "10.1103/physrevb.86.174506"
+  arxiv: "1201.2990"
+
+- title: "Magnetic penetration depth in the presence of a spin-density wave in multiband superconductors at zero temperature"
+  authors: "D Kuzmanovski, M G Vavilov"
+  journal: "Supercond. Sci. Technol. 25, 084001"
+  year: 2012
+  doi: "10.1088/0953-2048/25/8/084001"
+  arxiv: "1205.2564"
+
+- title: "Qubit relaxation from evanescent-wave Johnson noise"
+  authors: "Luke S. Langsjoen, Amrit Poudel, Maxim G. Vavilov, Robert Joynt"
+  journal: "Phys. Rev. A 86, 010301"
+  year: 2012
+  doi: "10.1103/physreva.86.010301"
+  arxiv: "1203.5024"
+
+- title: "Enhancement of <i>T</i><sub>c</sub> by disorder in underdoped iron pnictide superconductors"
+  authors: "R. M. Fernandes, M. G. Vavilov, A. V. Chubukov"
+  journal: "Phys. Rev. B 85, 140512"
+  year: 2012
+  doi: "10.1103/physrevb.85.140512"
+  arxiv: "1203.3012"
+
+- title: "Phase diagram of iron pnictides if doping acts as a source of disorder"
+  authors: "M. G. Vavilov, A. V. Chubukov"
+  journal: "Phys. Rev. B 84, 214521"
+  year: 2011
+  doi: "10.1103/physrevb.84.214521"
+  arxiv: "1110.0972"
+
+- title: "Jump in specific heat in the presence of a spin-density wave at the superconducting transition in iron pnictides"
+  authors: "M. G. Vavilov, A. V. Chubukov, A. B. Vorontsov"
+  journal: "Phys. Rev. B 84, 140502"
+  year: 2011
+  doi: "10.1103/physrevb.84.140502"
+  arxiv: "1104.5037"
+
+- title: "Differential conductance of point contacts between an iron-based superconductor and a normal metal"
+  authors: "D. Kuzmanovski, M. G. Vavilov"
+  journal: "Phys. Rev. B 84, 060514"
+  year: 2011
+  doi: "10.1103/physrevb.84.060514"
+  arxiv: "1105.3926"
+
+- title: "Phonon-induced resistance oscillations of two-dimensional electron systems drifting with supersonic velocities"
+  authors: "I. A. Dmitriev, R. Gellmann, M. G. Vavilov"
+  journal: "Phys. Rev. B 82, 201311"
+  year: 2010
+  doi: "10.1103/physrevb.82.201311"
+  arxiv: "1007.4211"
+
+- title: "Effect of an Ohmic environment on an optimally controlled flux-biased phase qubit"
+  authors: "Amrit Poudel, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 82, 144528"
+  year: 2010
+  doi: "10.1103/physrevb.82.144528"
+  arxiv: "1008.2554"
+
+- title: "Superconductivity and spin-density waves in multiband metals"
+  authors: "A. B. Vorontsov, M. G. Vavilov, A. V. Chubukov"
+  journal: "Phys. Rev. B 81, 174538"
+  year: 2010
+  doi: "10.1103/physrevb.81.174538"
+  arxiv: "1003.2389"
+
+- title: "Nonlinear Magnetoresistance Oscillations in Intensely Irradiated Two-Dimensional Electron Systems Induced by Multiphoton Processes"
+  authors: "M. Khodas, H. -S. Chiang, A. T. Hatke, M. A. Zudov, M. G. Vavilov, L. N. Pfeiffer, K. W. West"
+  journal: "Phys. Rev. Lett. 104, 206801"
+  year: 2010
+  doi: "10.1103/physrevlett.104.206801"
+  arxiv: "0912.1364"
+
+- title: "Coexistence between superconducting and spin density wave states in iron-based superconductors: Ginzburg–Landau analysis"
+  authors: "M G Vavilov, A V Chubukov, A B Vorontsov"
+  journal: "Supercond. Sci. Technol. 23, 054011"
+  year: 2010
+  doi: "10.1088/0953-2048/23/5/054011"
+  arxiv: "0912.3556"
+
+- title: "Reduced effect of impurities on the universal pairing scale in the cuprates"
+  authors: "A. B. Vorontsov, Ar. Abanov, M. G. Vavilov, A. V. Chubukov"
+  journal: "Phys. Rev. B 81, 012508"
+  year: 2010
+  doi: "10.1103/physrevb.81.012508"
+  arxiv: "0909.4580"
+
+- title: "Momentum dependence and nodes of the superconducting gap in the iron pnictides"
+  authors: "A. V. Chubukov, M. G. Vavilov, A. B. Vorontsov"
+  journal: "Phys. Rev. B 80, 140515"
+  year: 2009
+  doi: "10.1103/physrevb.80.140515"
+  arxiv: "0903.5547"
+
+- title: "Mechanisms of the microwave photoconductivity in two-dimensional electron systems with mixed disorder"
+  authors: "I. A. Dmitriev, M. Khodas, A. D. Mirlin, D. G. Polyakov, M. G. Vavilov"
+  journal: "Phys. Rev. B 80, 165327"
+  year: 2009
+  doi: "10.1103/physrevb.80.165327"
+  arxiv: "0908.2130"
+
+- title: "Coexistence of superconductivity and a spin-density wave in pnictide superconductors: Gap symmetry and nodal lines"
+  authors: "D. Parker, M. G. Vavilov, A. V. Chubukov, I. I. Mazin"
+  journal: "Phys. Rev. B 80, 100508"
+  year: 2009
+  doi: "10.1103/physrevb.80.100508"
+  arxiv: "0907.2826"
+
+- title: "Differential resistance of two dimensional electron systems subject to microwave radiation"
+  authors: "MAXIM KHODAS, MAXIM G. VAVILOV"
+  journal: "Int. J. Mod. Phys. B 23, 2693"
+  year: 2009
+  doi: "10.1142/s0217979209062207"
+  arxiv: ""
+
+- title: "Superfluid density and penetration depth in the iron pnictides"
+  authors: "A. B. Vorontsov, M. G. Vavilov, A. V. Chubukov"
+  journal: "Phys. Rev. B 79, 140507"
+  year: 2009
+  doi: "10.1103/physrevb.79.140507"
+  arxiv: "0901.0719"
+
+- title: "Stochastic dynamics of magnetization in a ferromagnetic nanoparticle out of equilibrium"
+  authors: "Denis M. Basko, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 79, 064418"
+  year: 2009
+  doi: "10.1103/physrevb.79.064418"
+  arxiv: "0809.2611"
+
+- title: "Interplay between magnetism and superconductivity in the iron pnictides"
+  authors: "A. B. Vorontsov, M. G. Vavilov, A. V. Chubukov"
+  journal: "Phys. Rev. B 79, 060508"
+  year: 2009
+  doi: "10.1103/physrevb.79.060508"
+  arxiv: "0812.2469"
+
+- title: "Effect of microwave radiation on the nonlinear resistivity of a two-dimensional electron gas at large filling factors"
+  authors: "Maxim Khodas, Maxim G. Vavilov"
+  journal: "Phys. Rev. B 78, 245319"
+  year: 2008
+  doi: "10.1103/physrevb.78.245319"
+  arxiv: "0811.0013"
+
+- title: "Spin Relaxation in Quantum Dots due to Electron Exchange with Leads"
+  authors: "A. B. Vorontsov, M. G. Vavilov"
+  journal: "Phys. Rev. Lett. 101, 226805"
+  year: 2008
+  doi: "10.1103/physrevlett.101.226805"
+  arxiv: "0810.4546"
+
+- title: "Decreasing excitation gap in Andreev billiards by disorder scattering"
+  authors: "F. Libisch, J. Möller, S. Rotter, M. G. Vavilov, J. Burgdörfer"
+  journal: "Europhys. Lett. 82, 47006"
+  year: 2008
+  doi: "10.1209/0295-5075/82/47006"
+  arxiv: "0803.3009"
+
+- title: "Effect of Coulomb interaction on current noise in open quantum dots"
+  authors: "G. Catelani, M. G. Vavilov"
+  journal: "Phys. Rev. B 76, 201303"
+  year: 2007
+  doi: "10.1103/physrevb.76.201303"
+  arxiv: "0711.2067"
+
+- title: "Nonlinear resistivity of a two-dimensional electron gas in a magnetic field"
+  authors: "M. G. Vavilov, I. L. Aleiner, L. I. Glazman"
+  journal: "Phys. Rev. B 76, 115331"
+  year: 2007
+  doi: "10.1103/physrevb.76.115331"
+  arxiv: "cond-mat/0611130"
+
+- title: "Photovoltaic Current Response of Mesoscopic Conductors to Quantized Cavity Modes"
+  authors: "Maxim G. Vavilov, A. Douglas Stone"
+  journal: "Phys. Rev. Lett. 97, 216801"
+  year: 2006
+  doi: "10.1103/physrevlett.97.216801"
+  arxiv: "cond-mat/0610384"
+
+- title: "Quantum chaotic scattering in time-dependent external fields: random matrix approach"
+  authors: "Maxim G Vavilov"
+  journal: "J. Phys. A: Math. Gen. 38, 10587"
+  year: 2005
+  doi: "10.1088/0305-4470/38/49/009"
+  arxiv: "cond-mat/0510254"
+
+- title: "Giant magneto-oscillations of electric-field-induced spin polarization in a two-dimensional electron gas"
+  authors: "Maxim G. Vavilov"
+  journal: "Phys. Rev. B 72, 195327"
+  year: 2005
+  doi: "10.1103/physrevb.72.195327"
+  arxiv: "cond-mat/0510024"
+
+- title: "Failure of the Wiedemann-Franz law in mesoscopic conductors"
+  authors: "Maxim G. Vavilov, A. Douglas Stone"
+  journal: "Phys. Rev. B 72, 205107"
+  year: 2005
+  doi: "10.1103/physrevb.72.205107"
+  arxiv: "cond-mat/0505695"
+
+- title: "Photovoltaic and rectification currents in quantum dots"
+  authors: "M. G. Vavilov, L. DiCarlo, C. M. Marcus"
+  journal: "Phys. Rev. B 71, 241309"
+  year: 2005
+  doi: "10.1103/physrevb.71.241309"
+  arxiv: "cond-mat/0410042"
+
+- title: "Theory of microwave-induced oscillations in the magnetoconductivity of a two-dimensional electron gas"
+  authors: "I. A. Dmitriev, M. G. Vavilov, I. L. Aleiner, A. D. Mirlin, D. G. Polyakov"
+  journal: "Phys. Rev. B 71, 115316"
+  year: 2005
+  doi: "10.1103/physrevb.71.115316"
+  arxiv: "cond-mat/0409590"
+
+- title: "Aharonov-Bohm Effect as a Probe of Interaction between Magnetic Impurities"
+  authors: "Victor M. Galitski, Maxim G. Vavilov, Leonid I. Glazman"
+  journal: "Phys. Rev. Lett. 94, 096602"
+  year: 2005
+  doi: "10.1103/physrevlett.94.096602"
+  arxiv: "cond-mat/0406733"
+
+- title: "Transport Spectroscopy of Kondo Quantum Dots Coupled by RKKY Interaction"
+  authors: "Maxim G. Vavilov, Leonid I. Glazman"
+  journal: "Phys. Rev. Lett. 94, 086805"
+  year: 2005
+  doi: "10.1103/physrevlett.94.086805"
+  arxiv: "cond-mat/0404366"
+
+- title: "Oscillatory Photoconductivity of a Two-Dimensional Electron Gas in a Magnetic Field"
+  authors: "I.A. Dmitriev, M.G. Vavilov, I.L. Aleiner, A.D. Mirlin, D.G. Polyakov"
+  journal: "Advances in Solid State Physics, p. 147"
+  year: 2004
+  doi: "10.1007/978-3-540-39970-4_12"
+  arxiv: ""
+
+- title: "Theory of the oscillatory photoconductivity of a two-dimensional electron system"
+  authors: "I.A. Dmitriev, M.G. Vavilov, I.L. Aleiner, A.D. Mirlin, D.G. Polyakov"
+  journal: "Physica E 25, 205"
+  year: 2004
+  doi: "10.1016/j.physe.2004.06.018"
+  arxiv: "cond-mat/0310668"
+
+- title: "Compressibility of a two-dimensional electron gas under microwave radiation"
+  authors: "M. G. Vavilov, I. A. Dmitriev, I. L. Aleiner, A. D. Mirlin, D. G. Polyakov"
+  journal: "Phys. Rev. B 70, 161306"
+  year: 2004
+  doi: "10.1103/physrevb.70.161306"
+  arxiv: "cond-mat/0405377"
+
+- title: "Magnetotransport in a two-dimensional electron gas at large filling factors"
+  authors: "M. G. Vavilov, I. L. Aleiner"
+  journal: "Phys. Rev. B 69, 035303"
+  year: 2004
+  doi: "10.1103/physrevb.69.035303"
+  arxiv: "cond-mat/0305478"
+
+- title: "Electron transport and energy relaxation in dilute magnetic alloys"
+  authors: "M. G. Vavilov, L. I. Glazman, A. I. Larkin"
+  journal: "Phys. Rev. B 68, 075119"
+  year: 2003
+  doi: "10.1103/physrevb.68.075119"
+  arxiv: "cond-mat/0305240"
+
+- title: "Electron energy and phase relaxation on magnetic impurities"
+  authors: "M.G. Vavilov, A. Kaminski, L.I. Glazman"
+  journal: "Physica E 18, 64"
+  year: 2003
+  doi: "10.1016/s1386-9477(02)00974-8"
+  arxiv: "cond-mat/0211392"
+
+- title: "Quantum disorder and quantum chaos in Andreev billiards"
+  authors: "M. G. Vavilov, A. I. Larkin"
+  journal: "Phys. Rev. B 67, 115335"
+  year: 2003
+  doi: "10.1103/physrevb.67.115335"
+  arxiv: "cond-mat/0210033"
+
+- title: "Conductance of mesoscopic systems with magnetic impurities"
+  authors: "M. G. Vavilov, L. I. Glazman"
+  journal: "Phys. Rev. B 67, 115310"
+  year: 2003
+  doi: "10.1103/physrevb.67.115310"
+  arxiv: "cond-mat/0210507"
+
+- title: "On the \"non-perturbative analysis\" of zero-temperature dephasing: I. Dyson equation and self energy"
+  authors: "I. L. Aleiner, B. L. Altshuler, M. G. Vavilov"
+  journal: ""
+  year: 2002
+  doi: ""
+  arxiv: "cond-mat/0208264"
+
+- title: "Noise through quantum pumps"
+  authors: "M. L. Polianski, M. G. Vavilov, P. W. Brouwer"
+  journal: "Phys. Rev. B 65, 245314"
+  year: 2002
+  doi: "10.1103/physrevb.65.245314"
+  arxiv: "cond-mat/0202241"
+
+- title: "Absence of Zero-Temperature Dephasing by Electron-Electron Interaction"
+  authors: "I. L. Aleiner, B. L. Altshuler, M. G. Vavilov"
+  journal: "J. Low Temp. Phys. 126, 1377"
+  year: 2002
+  doi: "10.1023/a:1013852321287"
+  arxiv: ""
+
+- title: "Comment on PRB 59, 9195 (1999) and 62, 14061 (2000) by D. S. Golubev and A. D. Zaikin, and on cond-mat/0110495 by D.S. Golubev, A.D. Zaikin, and Gerd Sch\\\"{o}n"
+  authors: "I. L. Aleiner, B. L. Altshuler, M. G. Vavilov"
+  journal: ""
+  year: 2001
+  doi: ""
+  arxiv: "cond-mat/0110545"
+
+- title: "Conductance fluctuations of open quantum dots under microwave radiation"
+  authors: "Maxim G. Vavilov, Igor L. Aleiner"
+  journal: "Phys. Rev. B 64, 085115"
+  year: 2001
+  doi: "10.1103/physrevb.64.085115"
+  arxiv: "cond-mat/0103177"
+
+- title: "Charge pumping and photovoltaic effect in open quantum dots"
+  authors: "Maxim G. Vavilov, Vinay Ambegaokar, Igor L. Aleiner"
+  journal: "Phys. Rev. B 63, 195313"
+  year: 2001
+  doi: "10.1103/physrevb.63.195313"
+  arxiv: "cond-mat/0008469"
+
+- title: "Universal Gap Fluctuations in the Superconductor Proximity Effect"
+  authors: "M. G. Vavilov, P. W. Brouwer, V. Ambegaokar, C. W. J. Beenakker"
+  journal: "Phys. Rev. Lett. 86, 874"
+  year: 2001
+  doi: "10.1103/physrevlett.86.874"
+  arxiv: "cond-mat/0006375"
+
+- title: "Theory of dephasing by external perturbation in open quantum dots"
+  authors: "Maxim G. Vavilov, Igor L. Aleiner"
+  journal: "Phys. Rev. B 60, R16311"
+  year: 1999
+  doi: "10.1103/physrevb.60.r16311"
+  arxiv: "cond-mat/9904433"
+
+- title: "Influence of Interaction on Weak Localization"
+  authors: "Maxim Vavilov, Vinay Ambegaokar"
+  journal: ""
+  year: 1999
+  doi: ""
+  arxiv: "cond-mat/9902127"
+
+- title: "De Haas-van Alphen effect in unconventional superconductors"
+  authors: "M. G. Vavilov, V. P. Mineev"
+  journal: "J. Exp. Theor. Phys. 86, 1191"
+  year: 1998
+  doi: "10.1134/1.558590"
+  arxiv: ""
+
+- title: "de Haas-van Alphen effect in superconductors"
+  authors: "M. G. Vavilov, V. P. Mineev"
+  journal: "J. Exp. Theor. Phys. 85, 1024"
+  year: 1997
+  doi: "10.1134/1.558415"
+  arxiv: ""
+
+- title: "De Haas–van Alphen effect in superconductors"
+  authors: "V P Mineev, M G Vavilov"
+  journal: "Phys.-Usp. 40, 1069"
+  year: 1997
+  doi: "10.1070/pu1997v040n10abeh001574"
+  arxiv: ""
+
+- title: "Intrinsic Decoherence in Mesoscopic Systems"
+  authors: "Maxim Vavilov, Vinay Ambegaokar"
+  journal: ""
+  year: 1997
+  doi: ""
+  arxiv: "cond-mat/9709241"

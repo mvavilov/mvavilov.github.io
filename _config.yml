@@ -53,11 +53,8 @@ exclude:
   - update_research.sh
   - scripts
   - JiakaiW.github.io-main
+  - members/README.md
 
-# Include additional files
-include:
-  - _pages
-  - _includes
 
 # Sass/SCSS settings
 sass:
